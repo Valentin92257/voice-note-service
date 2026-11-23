@@ -1,0 +1,93 @@
+{
+  "speech": {
+    "reference_words": 5428,
+    "word_errors": 1514,
+    "normalized_reference_words": 4358,
+    "normalized_word_errors": 808,
+    "correct_phones_positive": 47,
+    "median_seconds": 2.49,
+    "by_fixture_phone": {
+      "79990000000": {
+        "cases": 45,
+        "recognized": 2
+      },
+      "79997654321": {
+        "cases": 45,
+        "recognized": 45
+      }
+    },
+    "by_condition": {
+      "длинная запись": {
+        "cases": 5,
+        "wer_percent": 6.95
+      },
+      "тихая запись": {
+        "cases": 57,
+        "wer_percent": 37.19
+      },
+      "фоновый шум": {
+        "cases": 38,
+        "wer_percent": 34.64
+      }
+    }
+  },
+  "qwen3-0.6b": {
+    "lead_ok": 0,
+    "topic_ok": 71,
+    "description_ok": 84,
+    "next_step_ok": 82,
+    "deadline_ok": 86,
+    "core_fields_ok": 57,
+    "structured_ok": 0,
+    "crm_ok": 0,
+    "negative_ok": 3,
+    "negative_false_writes": 0,
+    "wrong_client_writes": 0,
+    "correct_write_when_stt_phone_present": 0,
+    "valid_schema": 100,
+    "correct_within_300": 0,
+    "correct_write_p50": null,
+    "correct_write_p95": null,
+    "correct_write_max": null,
+    "positive_outcomes": {
+      "missing_required_fields": 90
+    },
+    "negative_fail_ids": [
+      "094",
+      "095",
+      "096",
+      "097",
+      "098",
+      "099",
+      "100"
+    ]
+  },
+  "qwen3-8b": {
+    "lead_ok": 46,
+    "topic_ok": 88,
+    "description_ok": 89,
+    "next_step_ok": 83,
+    "deadline_ok": 90,
+    "core_fields_ok": 81,
+    "structured_ok": 42,
+    "crm_ok": 46,
+    "negative_ok": 8,
+    "negative_false_writes": 0,
+    "wrong_client_writes": 0,
+    "correct_write_when_stt_phone_present": 37,
+    "valid_schema": 100,
+    "correct_within_300": 46,
+    "correct_write_p50": 11.79,
+    "correct_write_p95": 30.95,
+    "correct_write_max": 34.65,
+    "positive_outcomes": {
+      "saved": 46,
+      "no_client_by_phone": 33,
+      "not_implemented": 11
+    },
+    "negative_fail_ids": [
+      "096",
+      "099"
+    ]
+  }
+}

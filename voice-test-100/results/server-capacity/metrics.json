@@ -1,0 +1,213 @@
+{
+  "env": {
+    "cpu": "Apple M3 Pro (11 total cores, 5P+6E), Linux aarch64 in Docker Desktop",
+    "host_ram_gib": 18,
+    "vm_configured_ram_gib": 14,
+    "vm_effective_ram_bytes": 14639140864,
+    "backend": "CPU only",
+    "transcription": "Whisper large-v3 FP32",
+    "llm": "Qwen3-8B-Q4_K_M",
+    "crm": "mock CRM",
+    "telegram": "local Bot API simulator and immediate confirmation",
+    "deadline_seconds": 300,
+    "observation_timeout_seconds": 330
+  },
+  "initial_vm_limit": {
+    "configured_ram_approx_gib": 8,
+    "effective_ram_bytes": 8217890816,
+    "both_models_ready": false,
+    "result": "both containers killed for lack of memory"
+  },
+  "native_burst": {
+    "transcripts_concurrent": true,
+    "bot_cgroup_ram_limit_gib": 10,
+    "bot_oom_killed": true,
+    "observed_worker_error": "KeyError"
+  },
+  "test_only_changes": {
+    "concurrent_whisper_limit": 1,
+    "qwen_concurrent_slots": 1,
+    "qwen_context": 4096,
+    "startup": "start Whisper first, map checkpoint with mmap, release temporary load allocations, then start Qwen",
+    "bot_memory_limit_gib": 11,
+    "qwen_memory_limit_gib": 7
+  },
+  "bot_initial_map": [
+    "10069684224",
+    "10071007232",
+    "anon 6731837440"
+  ],
+  "storage": {
+    "whisper_weights_bytes": 3087371615,
+    "qwen_gguf_bytes": 5027783488,
+    "images_sum_reported_bytes": 867202220
+  },
+  "profiles": {
+    "smoke": {
+      "whisper_vcpu": 4,
+      "qwen_vcpu": 4,
+      "model_vcpu": 8,
+      "simultaneous": 1,
+      "queued_whisper": false,
+      "sent": 1,
+      "saved_to_correct_client": 1,
+      "saved_within_300_seconds": 1,
+      "pct_within_300_seconds": 100.0,
+      "passes_80_pct": true,
+      "median_seconds": 86.334,
+      "max_seconds": 86.334,
+      "timeouts": 0,
+      "durations_seconds": [
+        20.67
+      ]
+    },
+    "native-cpu8-p3": {
+      "whisper_vcpu": 4,
+      "qwen_vcpu": 4,
+      "model_vcpu": 8,
+      "simultaneous": 3,
+      "queued_whisper": false,
+      "sent": 3,
+      "saved_to_correct_client": 0,
+      "saved_within_300_seconds": 0,
+      "pct_within_300_seconds": 0.0,
+      "passes_80_pct": false,
+      "median_seconds": null,
+      "max_seconds": null,
+      "timeouts": 2,
+      "durations_seconds": [
+        20.29,
+        21.13,
+        18.29
+      ]
+    },
+    "queued-cpu8-p3": {
+      "whisper_vcpu": 4,
+      "qwen_vcpu": 4,
+      "model_vcpu": 8,
+      "simultaneous": 3,
+      "queued_whisper": true,
+      "sent": 3,
+      "saved_to_correct_client": 3,
+      "saved_within_300_seconds": 3,
+      "pct_within_300_seconds": 100.0,
+      "passes_80_pct": true,
+      "median_seconds": 189.19,
+      "max_seconds": 236.408,
+      "timeouts": 0,
+      "durations_seconds": [
+        20.29,
+        21.13,
+        18.29
+      ],
+      "docker_stats_peak_combined_gib": 12.83
+    },
+    "queued-cpu8-p5": {
+      "whisper_vcpu": 4,
+      "qwen_vcpu": 4,
+      "model_vcpu": 8,
+      "simultaneous": 5,
+      "queued_whisper": true,
+      "sent": 5,
+      "saved_to_correct_client": 5,
+      "saved_within_300_seconds": 5,
+      "pct_within_300_seconds": 100.0,
+      "passes_80_pct": true,
+      "median_seconds": 180.382,
+      "max_seconds": 285.681,
+      "timeouts": 0,
+      "durations_seconds": [
+        19.09,
+        21.86,
+        19.04,
+        21.85,
+        19.72
+      ],
+      "docker_stats_peak_combined_gib": 12.64
+    },
+    "queued-cpu6-p3": {
+      "whisper_vcpu": 3,
+      "qwen_vcpu": 3,
+      "model_vcpu": 6,
+      "simultaneous": 3,
+      "queued_whisper": true,
+      "sent": 3,
+      "saved_to_correct_client": 3,
+      "saved_within_300_seconds": 3,
+      "pct_within_300_seconds": 100.0,
+      "passes_80_pct": true,
+      "median_seconds": 179.065,
+      "max_seconds": 232.31,
+      "timeouts": 0,
+      "durations_seconds": [
+        20.29,
+        21.13,
+        18.29
+      ],
+      "docker_stats_peak_combined_gib": 12.61
+    },
+    "queued-cpu4-p3": {
+      "whisper_vcpu": 2,
+      "qwen_vcpu": 2,
+      "model_vcpu": 4,
+      "simultaneous": 3,
+      "queued_whisper": true,
+      "sent": 3,
+      "saved_to_correct_client": 3,
+      "saved_within_300_seconds": 2,
+      "pct_within_300_seconds": 66.67,
+      "passes_80_pct": false,
+      "median_seconds": 234.412,
+      "max_seconds": 304.217,
+      "timeouts": 0,
+      "durations_seconds": [
+        20.29,
+        21.13,
+        18.29
+      ],
+      "docker_stats_peak_combined_gib": 12.86
+    },
+    "queued-cpu6-p5": {
+      "whisper_vcpu": 3,
+      "qwen_vcpu": 3,
+      "model_vcpu": 6,
+      "simultaneous": 5,
+      "queued_whisper": true,
+      "sent": 5,
+      "saved_to_correct_client": 5,
+      "saved_within_300_seconds": 4,
+      "pct_within_300_seconds": 80.0,
+      "passes_80_pct": true,
+      "median_seconds": 200.02,
+      "max_seconds": 322.805,
+      "timeouts": 0,
+      "durations_seconds": [
+        19.09,
+        21.86,
+        19.04,
+        21.85,
+        19.72
+      ],
+      "docker_stats_peak_combined_gib": 12.97
+    },
+    "queued-cpu8-near5": {
+      "whisper_vcpu": 4,
+      "qwen_vcpu": 4,
+      "model_vcpu": 8,
+      "simultaneous": 1,
+      "queued_whisper": true,
+      "sent": 1,
+      "saved_to_correct_client": 0,
+      "saved_within_300_seconds": 0,
+      "pct_within_300_seconds": 0.0,
+      "passes_80_pct": false,
+      "median_seconds": null,
+      "max_seconds": null,
+      "timeouts": 1,
+      "durations_seconds": [
+        282.06
+      ],
+      "docker_stats_peak_combined_gib": 13.1
+    }
+  }
+}

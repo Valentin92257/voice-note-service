@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from urllib.parse import urlsplit
 
 import httpx
@@ -11,6 +12,22 @@ from bot.models.note import FIELD_LABELS, Note
 
 MAX_RESPONSE_BYTES = 16_384
 MAX_NOTE_CHARS = 10_000
+
+# Accept transcribed digit groups, with the country prefix only in the first group.
+_TRANSCRIBED_PHONE = re.compile(
+    r"""
+    (?:
+        (?:плюс[ \t]+|\+[ \t]*)?[0-9]+
+        | «(?:плюс[ \t]+|\+[ \t]*)?[0-9]+»
+        | "(?:плюс[ \t]+|\+[ \t]*)?[0-9]+"
+    )
+    (?:
+        (?:[ \t]*[,-][ \t]*|[ \t]+)
+        (?:[0-9]+|«[0-9]+»|"[0-9]+"|\([0-9]+\))
+    )*
+    """,
+    re.IGNORECASE | re.VERBOSE,
+)
 
 
 class CRMNotConfiguredError(RuntimeError):
@@ -34,7 +51,7 @@ class CRMError(RuntimeError):
             "no_key": "Ошибка авторизации CRM. Обратитесь к администратору.",
             "empty_note": "CRM отклонила пустую заметку. Проверьте текст.",
             "niether_phone_nor_address": "Для сохранения нужен телефон клиента в поле «Лид».",
-            "not_implemented": "CRM пока не умеет искать клиента по адресу. Укажите телефон клиента в поле «Лид».",
+            "not_implemented": "Для сохранения в CRM укажите один полный телефон клиента в поле «Лид».",
             "invalid_request": "CRM отклонила данные. Проверьте номер и текст заметки.",
             "test_data": "В заметке остался тестовый номер клиента. Укажите настоящий телефон перед отправкой в CRM.",
         }
@@ -69,6 +86,19 @@ def _phone(phone: str | None) -> str:
         return ""
     digits = "".join(ch for ch in phone if ch.isdigit())
     return digits if 6 <= len(digits) <= 18 else ""
+
+
+def _client_phone(lead: str | None) -> str:
+    if not isinstance(lead, str):
+        return ""
+    value = lead.strip()
+    standard = _phone(value)
+    if standard and "+" not in value[1:]:
+        return standard
+    if not _TRANSCRIBED_PHONE.fullmatch(value):
+        return ""
+    digits = re.sub(r"[^0-9]", "", value)
+    return digits if re.fullmatch(r"7[0-9]{10}", digits) else ""
 
 
 def _validate_url(url: str) -> None:
@@ -113,7 +143,7 @@ class CRMService:
             raise CRMError("invalid_request")
         # Master accepts a phone or an address as lead. This CRM endpoint
         # only resolves a client by phone; do not guess using an address.
-        client_phone = _phone(note.lead)
+        client_phone = _client_phone(note.lead)
         if not client_phone:
             raise CRMError("not_implemented")
         # Synthetic fixture numbers are for mock CRM only.

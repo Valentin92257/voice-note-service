@@ -33,7 +33,7 @@ pip install -e .
 cp .env.example .env
 
 export TELEGRAM_BOT_TOKEN="..."
-export WHISPER_MODEL="small"
+export WHISPER_MODEL="large-v3"
 
 python -m bot.main
 ```

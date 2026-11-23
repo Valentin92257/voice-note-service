@@ -1,0 +1,71 @@
+{
+  "commit": "d9df9c8",
+  "branch": "feature/extractor",
+  "adapter_revision": "normalization for transcribed phone formats in working tree",
+  "dataset": {
+    "count": 100,
+    "positive": 90,
+    "negative": 10,
+    "audio_min_s": 5.74,
+    "audio_max_s": 155.48
+  },
+  "method": {
+    "whisper": "large-v3, CPU, FP32, 4 threads",
+    "extractor": "Qwen3-8B-Q4_K_M, llama.cpp b12503, Metal, 4096 tokens per slot, 4 slots",
+    "crm": "in-process mock CRM",
+    "timing": "sum of speech and post-speech stage wall times; queue between stages excluded; preloaded models",
+    "concurrency_note": "Whisper completed the entire batch first. Qwen and mock CRM then processed newly produced transcripts with up to four concurrent requests.",
+    "field_scoring": "same lexical rules as prior report, four fields excluding lead and additional_info",
+    "input_reused": false
+  },
+  "results": {
+    "wer_pct": 27.04,
+    "word_errors": 1468,
+    "reference_words": 5428,
+    "phone_normalized_wer_pct": 7.27,
+    "phone_normalized_word_errors": 317,
+    "phone_normalized_reference_words": 4358,
+    "complete_phone": 90,
+    "complete_phone_pct": 100.0,
+    "by_reference_phone": {
+      "79990000000": {
+        "complete": 45,
+        "cases": 45
+      },
+      "79997654321": {
+        "complete": 45,
+        "cases": 45
+      }
+    },
+    "correct_crm": 90,
+    "correct_crm_pct": 100.0,
+    "correct_within_300": 90,
+    "correct_within_300_pct": 100.0,
+    "topic_ok": 88,
+    "core_fields_ok": 88,
+    "description_ok": 90,
+    "next_step_ok": 90,
+    "deadline_ok": 90,
+    "negative_outcomes": {
+      "missing_required_fields": 3,
+      "no_client_by_phone": 4,
+      "redundant_client_by_phone": 3
+    },
+    "positive_outcomes": {
+      "saved": 90
+    },
+    "positive_fail_ids": [],
+    "correct_crm_in_core_fields_subset": 88,
+    "wrong_client_ids": [],
+    "negative_ok": 10,
+    "negative_false_write_ids": [],
+    "unexpected_negative_outcomes": {},
+    "valid_qwen_schema": 100,
+    "stt_p50_seconds": 9.55,
+    "stt_p95_seconds": 14.82,
+    "stt_max_seconds": 116.6853,
+    "write_p50_seconds": 18.12,
+    "write_p95_seconds": 71.41,
+    "write_max_seconds": 140.38
+  }
+}
