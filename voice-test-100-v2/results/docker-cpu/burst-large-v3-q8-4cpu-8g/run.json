@@ -1,0 +1,72 @@
+{
+  "name": "burst-large-v3-q8-4cpu-8g",
+  "whisper": "large-v3",
+  "qwen": "8",
+  "stt_cpu": 2,
+  "qwen_cpu": 2,
+  "stt_mib": 3072,
+  "qwen_mib": 4864,
+  "ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "011",
+    "016",
+    "025",
+    "026",
+    "051",
+    "052"
+  ],
+  "parallel": 5,
+  "waves": true,
+  "long_probe": false,
+  "boot_s": {
+    "telegram": 2.4,
+    "mock-crm": 0.45
+  },
+  "container_states": {
+    "telegram": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 28741,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-28T00:19:04.80363296Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "mock-crm": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 28742,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-28T00:19:04.79223671Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "bot": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": true,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 137,
+      "Error": "",
+      "StartedAt": "2026-11-28T00:19:04.802530543Z",
+      "FinishedAt": "2026-11-28T00:19:10.350545463Z"
+    },
+    "llama": {}
+  },
+  "error": "bot exited (137, OOM=True)",
+  "wall_s": 6.83
+}

@@ -1,0 +1,27 @@
+{
+  "name": "full-4cpu-10g",
+  "whisper": "gigaam-v4-rnnt-raw",
+  "qwen": "8",
+  "stt_cpu": 2,
+  "qwen_cpu": 2,
+  "stt_mib": 3584,
+  "qwen_mib": 6400,
+  "ids": [],
+  "parallel": 3,
+  "waves": false,
+  "long_probe": false,
+  "boot_s": {
+    "telegram": 2.66,
+    "mock-crm": 0.5,
+    "bot": 8.71,
+    "llama": 51.74
+  },
+  "container_states": {
+    "telegram": {},
+    "mock-crm": {},
+    "bot": {},
+    "llama": {}
+  },
+  "error": "Telegram benchmark exited 255; see runner.log",
+  "wall_s": 91.44
+}

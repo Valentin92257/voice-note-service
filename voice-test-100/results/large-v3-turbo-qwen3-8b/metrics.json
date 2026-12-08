@@ -1,0 +1,249 @@
+{
+  "commit": "7d41127",
+  "branch": "feature/extractor",
+  "adapter_revision": "committed normalization of transcribed phone formats",
+  "dataset": {
+    "count": 100,
+    "positive": 90,
+    "negative": 10,
+    "audio_min_s": 5.74,
+    "audio_max_s": 155.48
+  },
+  "method": {
+    "whisper": "large-v3-turbo, openai-whisper 20250625, Apple M3 Pro, CPU, FP32, 4 threads",
+    "extractor": "Qwen3-8B-Q4_K_M, llama.cpp b12503, Metal, 4096 tokens per slot, 4 slots",
+    "crm": "in-process mock CRM",
+    "timing": "sum of speech and post-speech stage wall times; queue between stages excluded; preloaded models",
+    "concurrency_note": "Whisper completed the entire batch first. Qwen and mock CRM then processed newly produced transcripts with up to four concurrent requests.",
+    "field_scoring": "same lexical rules as prior report, four fields excluding lead and additional_info",
+    "input_reused": false,
+    "telegram": "not included",
+    "autotests_passed": 75
+  },
+  "results": {
+    "wer_pct": 25.79,
+    "word_errors": 1400,
+    "reference_words": 5428,
+    "phone_normalized_wer_pct": 8.93,
+    "phone_normalized_word_errors": 389,
+    "phone_normalized_reference_words": 4358,
+    "missing_phone_ids": [
+      "002",
+      "004",
+      "006",
+      "008",
+      "010",
+      "012",
+      "014",
+      "016",
+      "018",
+      "020",
+      "022",
+      "024",
+      "026",
+      "028",
+      "030",
+      "032",
+      "034",
+      "036",
+      "038",
+      "040",
+      "042",
+      "044",
+      "046",
+      "048",
+      "050",
+      "052",
+      "054",
+      "056",
+      "058",
+      "060",
+      "062",
+      "064",
+      "066",
+      "068",
+      "070",
+      "072",
+      "074",
+      "076",
+      "078",
+      "080"
+    ],
+    "complete_phone": 50,
+    "complete_phone_pct": 55.56,
+    "by_reference_phone": {
+      "79990000000": {
+        "complete": 5,
+        "cases": 45
+      },
+      "79997654321": {
+        "complete": 45,
+        "cases": 45
+      }
+    },
+    "correct_crm": 50,
+    "correct_crm_pct": 55.56,
+    "correct_within_300": 50,
+    "correct_within_300_pct": 55.56,
+    "topic_ok": 87,
+    "core_fields_ok": 87,
+    "description_ok": 90,
+    "next_step_ok": 90,
+    "deadline_ok": 90,
+    "negative_outcomes": {
+      "missing_required_fields": 3,
+      "no_client_by_phone": 4,
+      "redundant_client_by_phone": 3
+    },
+    "positive_outcomes": {
+      "saved": 50,
+      "no_client_by_phone": 40
+    },
+    "positive_fail_ids": [
+      "002",
+      "004",
+      "006",
+      "008",
+      "010",
+      "012",
+      "014",
+      "016",
+      "018",
+      "020",
+      "022",
+      "024",
+      "026",
+      "028",
+      "030",
+      "032",
+      "034",
+      "036",
+      "038",
+      "040",
+      "042",
+      "044",
+      "046",
+      "048",
+      "050",
+      "052",
+      "054",
+      "056",
+      "058",
+      "060",
+      "062",
+      "064",
+      "066",
+      "068",
+      "070",
+      "072",
+      "074",
+      "076",
+      "078",
+      "080"
+    ],
+    "correct_crm_in_core_fields_subset": 49,
+    "wrong_client_ids": [],
+    "negative_ok": 10,
+    "negative_false_write_ids": [],
+    "unexpected_negative_outcomes": {},
+    "valid_qwen_schema": 100,
+    "stt_p50_seconds": 5.44,
+    "stt_p95_seconds": 8.53,
+    "stt_max_seconds": 26.0474,
+    "write_p50_seconds": 14.7,
+    "write_p95_seconds": 20.47,
+    "write_max_seconds": 48.224
+  },
+  "baseline": {
+    "path": "voice-test-100/results/large-v3-qwen3-8b/final-full-run/metrics.json",
+    "method": {
+      "whisper": "large-v3, CPU, FP32, 4 threads",
+      "extractor": "Qwen3-8B-Q4_K_M, llama.cpp b12503, Metal, 4096 tokens per slot, 4 slots",
+      "crm": "in-process mock CRM",
+      "timing": "sum of speech and post-speech stage wall times; queue between stages excluded; preloaded models",
+      "concurrency_note": "Whisper completed the entire batch first. Qwen and mock CRM then processed newly produced transcripts with up to four concurrent requests.",
+      "field_scoring": "same lexical rules as prior report, four fields excluding lead and additional_info",
+      "input_reused": false
+    },
+    "results": {
+      "wer_pct": 27.04,
+      "word_errors": 1468,
+      "reference_words": 5428,
+      "phone_normalized_wer_pct": 7.27,
+      "phone_normalized_word_errors": 317,
+      "phone_normalized_reference_words": 4358,
+      "complete_phone": 90,
+      "complete_phone_pct": 100.0,
+      "by_reference_phone": {
+        "79990000000": {
+          "complete": 45,
+          "cases": 45
+        },
+        "79997654321": {
+          "complete": 45,
+          "cases": 45
+        }
+      },
+      "correct_crm": 90,
+      "correct_crm_pct": 100.0,
+      "correct_within_300": 90,
+      "correct_within_300_pct": 100.0,
+      "topic_ok": 88,
+      "core_fields_ok": 88,
+      "description_ok": 90,
+      "next_step_ok": 90,
+      "deadline_ok": 90,
+      "negative_outcomes": {
+        "missing_required_fields": 3,
+        "no_client_by_phone": 4,
+        "redundant_client_by_phone": 3
+      },
+      "positive_outcomes": {
+        "saved": 90
+      },
+      "positive_fail_ids": [],
+      "correct_crm_in_core_fields_subset": 88,
+      "wrong_client_ids": [],
+      "negative_ok": 10,
+      "negative_false_write_ids": [],
+      "unexpected_negative_outcomes": {},
+      "valid_qwen_schema": 100,
+      "stt_p50_seconds": 9.55,
+      "stt_p95_seconds": 14.82,
+      "stt_max_seconds": 116.6853,
+      "write_p50_seconds": 18.12,
+      "write_p95_seconds": 71.41,
+      "write_max_seconds": 140.38
+    }
+  },
+  "matched_speech_timing": {
+    "all": {
+      "count": 100,
+      "turbo_median_seconds": 5.44,
+      "large_median_seconds": 9.55,
+      "speedup_median_per_record": 1.801
+    },
+    "up_to_30s": {
+      "count": 92,
+      "turbo_median_seconds": 5.42,
+      "large_median_seconds": 9.45,
+      "speedup_median_per_record": 1.795
+    },
+    "over_120s": {
+      "count": 5,
+      "turbo_median_seconds": 23.76,
+      "large_median_seconds": 82.03,
+      "speedup_median_per_record": 3.445
+    }
+  },
+  "separate_long_probe": {
+    "id": "101",
+    "duration_seconds": 282.06,
+    "stt_seconds": 57.076,
+    "seconds_to_crm": 67.83,
+    "crm": "saved",
+    "crm_ok": true,
+    "client_id": 790,
+    "expected_client_id": 790
+  }
+}

@@ -1,0 +1,6 @@
+7d411270f7f22d2d3a12af52f533111a5e03f3b9
+GigaAM commit e9bbf2e773eedd217c6f0d3b89b9728c41332b7d
+voice-capacity-gigaam-v4:e9bbf2e sha256:37c87038ce5e1e34a4d4ad4d097593e955db2dd2f16a560ee42b79e5d3123ea2
+ghcr.io/ggml-org/llama.cpp:server sha256:c2cf6c72d913b6c89a5f0929f2a866e6161e09e7dc187e0f3b0f21e923e26db3
+MD5 (/Users/valentingorcatov/PycharmProjects/voice-note-service/.venv/voice-docker-bench/gigaam-v4/checkpoints/v4_rnnt.ckpt) = af1027b4fa8b306c7aa1974e4b740fe0
+MD5 (/Users/valentingorcatov/PycharmProjects/voice-note-service/.venv/voice-docker-bench/gigaam-v4/checkpoints/vad.ckpt) = de4f63d34555b07278c7e3022e2b4b7f

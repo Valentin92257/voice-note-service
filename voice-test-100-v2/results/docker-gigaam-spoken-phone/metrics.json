@@ -1,0 +1,3125 @@
+{
+  "before": {
+    "name": "full-gigaam-v4-rnnt-raw-q8-8cpu-14g",
+    "run": {
+      "name": "full-gigaam-v4-rnnt-raw-q8-8cpu-14g",
+      "whisper": "gigaam-v4-rnnt-raw",
+      "qwen": "8",
+      "stt_cpu": 4,
+      "qwen_cpu": 4,
+      "stt_mib": 6144,
+      "qwen_mib": 7936,
+      "ids": [],
+      "parallel": 3,
+      "waves": false,
+      "long_probe": true,
+      "boot_s": {
+        "telegram": 2.47,
+        "mock-crm": 0.6,
+        "bot": 2.01,
+        "llama": 7.28
+      },
+      "container_states": {
+        "telegram": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1956,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-01T23:17:38.350731003Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "mock-crm": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1943,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-01T23:17:38.337372461Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "bot": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1965,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-01T23:17:38.351747878Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "llama": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 2233,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-01T23:17:43.682792381Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-01T23:34:15.753343506Z",
+                "End": "2026-12-01T23:34:15.790063673Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  13648      0                              0\r100     15 100     15   0      0  13392      0                              0\r100     15 100     15   0      0  13215      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-01T23:34:45.800896173Z",
+                "End": "2026-12-01T23:34:45.846727423Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  14492      0                              0\r100     15 100     15   0      0  14164      0                              0\r100     15 100     15   0      0  13966      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-01T23:35:15.848429215Z",
+                "End": "2026-12-01T23:35:15.898520798Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  14272      0                              0\r100     15 100     15   0      0  13953      0                              0\r100     15 100     15   0      0  13761      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-01T23:35:45.899921881Z",
+                "End": "2026-12-01T23:35:45.961204048Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0{\"status\":\"ok\"}\r100     15 100     15   0      0   7560      0                              0\r100     15 100     15   0      0   7429      0                              0\r100     15 100     15   0      0   7331      0                              0\n"
+              },
+              {
+                "Start": "2026-12-01T23:36:15.965653631Z",
+                "End": "2026-12-01T23:36:16.02209459Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   8365      0                              0\r100     15 100     15   0      0   8228      0                              0\r100     15 100     15   0      0   8165      0                              0\n{\"status\":\"ok\"}"
+              }
+            ]
+          }
+        }
+      },
+      "error": null,
+      "wall_s": 1134.29
+    },
+    "n": 100,
+    "positive": 90,
+    "negative": 10,
+    "expected_rows": 100,
+    "positive_correct": 13,
+    "within_300_s": 13,
+    "negative_correct": 4,
+    "wrong_client": 0,
+    "unexpected_writes": 0,
+    "outcomes": {
+      "saved": 13,
+      "not_implemented": 78,
+      "no_client_by_phone": 5,
+      "no_note": 3,
+      "redundant_client_by_phone": 1
+    },
+    "positive_failures": {
+      "not_implemented": 72,
+      "no_client_by_phone": 5
+    },
+    "runtime_errors": [],
+    "stt_phone_correct": 84,
+    "stt_phone_eval_n": 90,
+    "qwen_bad_lead_with_correct_stt": 4,
+    "qwen_schema_absent": 0,
+    "qwen_lead_eval_n": 84,
+    "lead_ok_but_crm_failed": [
+      "003",
+      "001",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "011",
+      "012",
+      "013",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
+      "027",
+      "028",
+      "029",
+      "030",
+      "031",
+      "032",
+      "033",
+      "035",
+      "036",
+      "037",
+      "039",
+      "040",
+      "041",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "052",
+      "053",
+      "054",
+      "057",
+      "060",
+      "061",
+      "062",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080"
+    ],
+    "field_errors": {
+      "deadline": 64,
+      "any": 65,
+      "topic": 2,
+      "next_step": 1
+    },
+    "field_eval_n": 90,
+    "stt_wer": {
+      "words": 5428,
+      "errors": 398,
+      "normalized_words": 4358,
+      "normalized_errors": 479
+    },
+    "times": {
+      "stt_seconds": {
+        "n": 100,
+        "mean": 1.5733476081899966,
+        "p50": 1.2611139589999993,
+        "p95": 2.4135087929998917,
+        "max": 8.954784795999899
+      },
+      "qwen_seconds": {
+        "n": 100,
+        "mean": 10.688882136909994,
+        "p50": 9.85262673349996,
+        "p95": 19.905369550999993,
+        "max": 30.081471388000068
+      },
+      "stt_queue_s": {
+        "n": 100,
+        "mean": 0.03508172918000597,
+        "p50": 5.4585000270890305e-06,
+        "p95": 2.2833000002719928e-05,
+        "max": 2.423668625999994
+      },
+      "qwen_queue_s": {
+        "n": 100,
+        "mean": 19.011823984420005,
+        "p50": 18.190875132500025,
+        "p95": 32.4249498480001,
+        "max": 55.01060739999991
+      },
+      "elapsed_s": {
+        "n": 100,
+        "mean": 31.330667380069997,
+        "p50": 30.465301617999984,
+        "p95": 53.43640756599996,
+        "max": 85.48379062200001
+      },
+      "qwen_compute_s": {
+        "n": 100,
+        "mean": 10.738708125679258,
+        "p50": 9.908434783164829,
+        "p95": 19.943436346938775,
+        "max": 30.13478240084388
+      },
+      "crm_correct_elapsed_s": {
+        "n": 13,
+        "mean": 28.28346024361535,
+        "p50": 27.585440095999957,
+        "p95": 33.853644764999956,
+        "max": 33.853644764999956
+      }
+    },
+    "positive_by_duration": {
+      "0–30": {
+        "n": 79,
+        "within_300_s": 9,
+        "stt": {
+          "n": 79,
+          "mean": 1.1905671935696147,
+          "p50": 1.2580351679999922,
+          "p95": 1.623717584000019,
+          "max": 1.8245816260000538
+        },
+        "qwen": {
+          "n": 79,
+          "mean": 10.0696050652405,
+          "p50": 10.129334462000088,
+          "p95": 12.12002608900002,
+          "max": 19.905369550999993
+        }
+      },
+      "30–60": {
+        "n": 6,
+        "within_300_s": 4,
+        "stt": {
+          "n": 6,
+          "mean": 2.1994082509999466,
+          "p50": 2.2556398754999805,
+          "p95": 2.4135087929998917,
+          "max": 2.4135087929998917
+        },
+        "qwen": {
+          "n": 6,
+          "mean": 9.502698768166605,
+          "p50": 9.390253337999866,
+          "p95": 10.618740420999984,
+          "max": 10.618740420999984
+        }
+      },
+      "60–300": {
+        "n": 5,
+        "within_300_s": 0,
+        "stt": {
+          "n": 5,
+          "mean": 8.621844304000001,
+          "p50": 8.825677087000031,
+          "p95": 8.954784795999899,
+          "max": 8.954784795999899
+        },
+        "qwen": {
+          "n": 5,
+          "mean": 28.501786354399997,
+          "p50": 29.081469929999912,
+          "p95": 30.081471388000068,
+          "max": 30.081471388000068
+        }
+      }
+    },
+    "sampled_peak_by_service_bytes": {
+      "mock-crm": 38535168.0,
+      "bot": 2441688907.776,
+      "llama": 6009732988.928
+    },
+    "memory_sample_count": 6684,
+    "same_sample_peak_bytes": 8450348154.880001,
+    "details": [
+      {
+        "id": "002",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "003",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "001",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "004",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "005",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "006",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "007",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "008",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "009",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "010",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "011",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "012",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "013",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "014",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "015",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "016",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "017",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "018",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "019",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "020",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "021",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "022",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "023",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "024",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "025",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "026",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "027",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "028",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "029",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "030",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "031",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "032",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "033",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "034",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "035",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "036",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "037",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "038",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "039",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "040",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "041",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "042",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "043",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "044",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "045",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "046",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "047",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "048",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "049",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "050",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "051",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "052",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "053",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "054",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "055",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "056",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": false,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "057",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "058",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "059",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "060",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": false,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "061",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "062",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "063",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "064",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "065",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "066",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "067",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "068",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "069",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "070",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": false,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "071",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "072",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "073",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "074",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "075",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "076",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "077",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "078",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "079",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "080",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "081",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "082",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "083",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "084",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "085",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "086",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "087",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "088",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "089",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "090",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      }
+    ],
+    "long": [
+      {
+        "id": "101",
+        "outcome": "not_implemented",
+        "received_s": 0.001200124999968466,
+        "transcript": "телефон клиента плюс семь девять девять девять семь шесть пять четыре три тема разговора подбор квартиры клиент рассматривает двухкомнатную квартиру сначала мы уточнили цель разговора клиент хотел спокойно обсудить уже известные варианты я попросил его перечислить что для него важнее всего чтобы мы одинаково понимали задачу я объяснил что могу проверить информацию и вернуться с ответом клиент сказал что ему удобнее получить все одним сообщением так ему будет проще вернуться к деталям после разговора потом вернулись к исходной просьбе я переспросил правильно ли записал главное клиент подтвердил что в первую очередь нужно разобраться с тем о чем он сказал в начале я напомнил что детали могут поменяться после уточнения клиент отнесся к этому спокойно и предложил сначала проверить все что мы обсуждали остальные вопросы можно будет поднять позже мы также обсудили порядок действий клиенту важно понимать когда появится следующая информация я сказал что сначала соберу все в одном месте затем сообщу что удалось выяснить разговор несколько раз прерывался после пауз я кратко повторял уже сказанное чтобы продолжить с того же места в конце я еще раз попросил подтвердить итог разговора мы договорились что следующий контакт начнется с этого итога клиент сможет сразу сказать остались ли у него вопросы я попросил пока ориентироваться на то что мы зафиксировали когда разговор вернулся к теме бэкслэш подбор квартиры бэкс я еще раз записал основной запрос клиент рассматривает двухкомнатную квартиру в том числе мы проверили что понимаем кто должен связаться следующим клиент будет ждать моего сообщения и сможет ответить когда ему станет удобно для себя я отметил что перед отправкой нужно проверить рабочую информацию и перечитать сообщение если какой то детали не хватает лучше уточнить ее отдельно в завершении клиент поблагодарил за разговор я повторил наш план и попросил сообщить если обстоятельства изменятся на этом разговор закончили следующий шаг подобрать варианты с отдельной кухней сделать это нужно до двадцать шестого ноября",
+        "stt_seconds": 12.283326421999845,
+        "stt_queue_s": 3.000000106112566e-06,
+        "fields": {
+          "lead": "телефон клиента плюс семь девять девять девять семь шесть пять четыре три",
+          "topic": "подбор квартиры",
+          "description": "Клиент рассматривает двухкомнатную квартиру. Обсуждали приоритеты, порядок действий, проверку информации и сроки. Клиент хочет получить все в одном сообщении, чтобы вернуться к деталям. Согласовали следующий шаг: подобрать варианты с отдельной кухней до 26 ноября.",
+          "next_step": "подобрать варианты с отдельной кухней",
+          "deadline": "двадцать шестого ноября",
+          "additional_info": "Клиент будет ждать сообщения, сможет ответить когда удобно. Нужно проверить рабочую информацию и перечитать сообщение перед отправкой. Если детали не хватает, лучше уточнить их отдельно."
+        },
+        "qwen_seconds": 27.877405345999932,
+        "qwen_queue_s": 1.2417000107234344e-05,
+        "qwen_prompt_tokens": 549,
+        "qwen_completion_tokens": 232,
+        "qwen_prompt_tokens_per_second": 40.64529627311507,
+        "qwen_completion_tokens_per_second": 16.08900857439683,
+        "crm_seconds": 2.7667000040310086e-05,
+        "client_id": null,
+        "requested_phone": null,
+        "error": null,
+        "elapsed_s": 40.173989767999956,
+        "events": [
+          {
+            "event": "submitted",
+            "at": 1183.892904496
+          },
+          {
+            "event": "voice_received",
+            "at": 1183.894104621
+          },
+          {
+            "event": "get_file",
+            "at": 1183.896682162
+          },
+          {
+            "event": "stt",
+            "at": 1196.182848001,
+            "seconds": 12.283326421999845,
+            "queue_s": 3.000000106112566e-06,
+            "text": "телефон клиента плюс семь девять девять девять семь шесть пять четыре три тема разговора подбор квартиры клиент рассматривает двухкомнатную квартиру сначала мы уточнили цель разговора клиент хотел спокойно обсудить уже известные варианты я попросил его перечислить что для него важнее всего чтобы мы одинаково понимали задачу я объяснил что могу проверить информацию и вернуться с ответом клиент сказал что ему удобнее получить все одним сообщением так ему будет проще вернуться к деталям после разговора потом вернулись к исходной просьбе я переспросил правильно ли записал главное клиент подтвердил что в первую очередь нужно разобраться с тем о чем он сказал в начале я напомнил что детали могут поменяться после уточнения клиент отнесся к этому спокойно и предложил сначала проверить все что мы обсуждали остальные вопросы можно будет поднять позже мы также обсудили порядок действий клиенту важно понимать когда появится следующая информация я сказал что сначала соберу все в одном месте затем сообщу что удалось выяснить разговор несколько раз прерывался после пауз я кратко повторял уже сказанное чтобы продолжить с того же места в конце я еще раз попросил подтвердить итог разговора мы договорились что следующий контакт начнется с этого итога клиент сможет сразу сказать остались ли у него вопросы я попросил пока ориентироваться на то что мы зафиксировали когда разговор вернулся к теме бэкслэш подбор квартиры бэкс я еще раз записал основной запрос клиент рассматривает двухкомнатную квартиру в том числе мы проверили что понимаем кто должен связаться следующим клиент будет ждать моего сообщения и сможет ответить когда ему станет удобно для себя я отметил что перед отправкой нужно проверить рабочую информацию и перечитать сообщение если какой то детали не хватает лучше уточнить ее отдельно в завершении клиент поблагодарил за разговор я повторил наш план и попросил сообщить если обстоятельства изменятся на этом разговор закончили следующий шаг подобрать варианты с отдельной кухней сделать это нужно до двадцать шестого ноября"
+          },
+          {
+            "event": "qwen",
+            "at": 1224.060946931,
+            "seconds": 27.877405345999932,
+            "queue_s": 1.2417000107234344e-05,
+            "fields": {
+              "lead": "телефон клиента плюс семь девять девять девять семь шесть пять четыре три",
+              "topic": "подбор квартиры",
+              "description": "Клиент рассматривает двухкомнатную квартиру. Обсуждали приоритеты, порядок действий, проверку информации и сроки. Клиент хочет получить все в одном сообщении, чтобы вернуться к деталям. Согласовали следующий шаг: подобрать варианты с отдельной кухней до 26 ноября.",
+              "next_step": "подобрать варианты с отдельной кухней",
+              "deadline": "двадцать шестого ноября",
+              "additional_info": "Клиент будет ждать сообщения, сможет ответить когда удобно. Нужно проверить рабочую информацию и перечитать сообщение перед отправкой. Если детали не хватает, лучше уточнить их отдельно."
+            },
+            "can_send": true,
+            "elapsed_ms": 27876.3,
+            "prompt_tokens": 549,
+            "completion_tokens": 232,
+            "prompt_tokens_per_second": 40.64529627311507,
+            "completion_tokens_per_second": 16.08900857439683
+          },
+          {
+            "event": "preview",
+            "at": 1224.064377056
+          },
+          {
+            "event": "confirmed",
+            "at": 1224.064386806
+          },
+          {
+            "event": "crm",
+            "at": 1224.066894264,
+            "seconds": 2.7667000040310086e-05,
+            "outcome": "not_implemented"
+          }
+        ],
+        "admitted_to_crm": false,
+        "expected_crm": "saved",
+        "expected_client_id": 790,
+        "crm_ok": false,
+        "duration_s": 282.06,
+        "condition": "длинная запись около 5 минут"
+      }
+    ],
+    "lead_flow": {
+      "correct_lead": 80,
+      "correct_phone_sent": 13,
+      "correct_spoken_rejected": 67,
+      "rejected_before_request": 72
+    }
+  },
+  "after": {
+    "name": "full-gigaam-v4-rnnt-raw-q8-8cpu-14g",
+    "run": {
+      "name": "full-gigaam-v4-rnnt-raw-q8-8cpu-14g",
+      "whisper": "gigaam-v4-rnnt-raw",
+      "qwen": "8",
+      "stt_cpu": 4,
+      "qwen_cpu": 4,
+      "stt_mib": 6144,
+      "qwen_mib": 7936,
+      "ids": [],
+      "parallel": 3,
+      "waves": false,
+      "long_probe": false,
+      "boot_s": {
+        "telegram": 2.44,
+        "mock-crm": 0.52,
+        "bot": 3.55,
+        "llama": 8.22
+      },
+      "container_states": {
+        "telegram": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 917,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-02T10:18:08.899789715Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "mock-crm": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 920,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-02T10:18:08.899439256Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "bot": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 918,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-02T10:18:08.900214798Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "llama": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1236,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-02T10:18:15.684014468Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-02T10:36:17.995703344Z",
+                "End": "2026-12-02T10:36:18.145728802Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   4335      0                              0\r100     15 100     15   0      0   4300      0                              0\r100     15 100     15   0      0   4283      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-02T10:36:48.146364136Z",
+                "End": "2026-12-02T10:36:48.198197636Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  11303      0                              0\r100     15 100     15   0      0  10989      0                              0\r100     15 100     15   0      0  10814      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-02T10:37:18.201728511Z",
+                "End": "2026-12-02T10:37:18.260541594Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  17985      0                              0\r100     15 100     15   0      0  17523      0                              0\r100     15 100     15   0      0  17221      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-02T10:37:48.262424761Z",
+                "End": "2026-12-02T10:37:48.309361969Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0  14506      0                              0\r100     15 100     15   0      0  14191      0                              0\r100     15 100     15   0      0  13966      0                              0\n{\"status\":\"ok\"}"
+              },
+              {
+                "Start": "2026-12-02T10:38:18.315409677Z",
+                "End": "2026-12-02T10:38:18.371116677Z",
+                "ExitCode": 0,
+                "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0{\"status\":\"ok\"}\r100     15 100     15   0      0   9803      0                              0\r100     15 100     15   0      0   9664      0                              0\r100     15 100     15   0      0   9572      0                              0\n"
+              }
+            ]
+          }
+        }
+      },
+      "error": null,
+      "wall_s": 1220.61
+    },
+    "n": 100,
+    "positive": 90,
+    "negative": 10,
+    "expected_rows": 100,
+    "positive_correct": 80,
+    "within_300_s": 80,
+    "negative_correct": 8,
+    "wrong_client": 0,
+    "unexpected_writes": 0,
+    "outcomes": {
+      "saved": 80,
+      "no_client_by_phone": 7,
+      "not_implemented": 7,
+      "no_note": 3,
+      "redundant_client_by_phone": 3
+    },
+    "positive_failures": {
+      "no_client_by_phone": 5,
+      "not_implemented": 5
+    },
+    "runtime_errors": [],
+    "stt_phone_correct": 84,
+    "stt_phone_eval_n": 90,
+    "qwen_bad_lead_with_correct_stt": 4,
+    "qwen_schema_absent": 0,
+    "qwen_lead_eval_n": 84,
+    "lead_ok_but_crm_failed": [],
+    "field_errors": {
+      "deadline": 64,
+      "any": 65,
+      "topic": 2,
+      "next_step": 1
+    },
+    "field_eval_n": 90,
+    "stt_wer": {
+      "words": 5428,
+      "errors": 398,
+      "normalized_words": 4358,
+      "normalized_errors": 479
+    },
+    "times": {
+      "stt_seconds": {
+        "n": 100,
+        "mean": 2.0353066017999986,
+        "p50": 1.3151525425000017,
+        "p95": 3.917732793999903,
+        "max": 15.35846033900009
+      },
+      "qwen_seconds": {
+        "n": 100,
+        "mean": 11.954282054910001,
+        "p50": 10.407990047000055,
+        "p95": 21.677500552000005,
+        "max": 36.46599839199996
+      },
+      "stt_queue_s": {
+        "n": 100,
+        "mean": 0.04180075752998661,
+        "p50": 7.833499935827604e-06,
+        "p95": 2.3374999955194653e-05,
+        "max": 2.9249623350000036
+      },
+      "qwen_queue_s": {
+        "n": 100,
+        "mean": 20.951056122969998,
+        "p50": 18.933950237999994,
+        "p95": 39.34982056000001,
+        "max": 66.86991611400003
+      },
+      "elapsed_s": {
+        "n": 100,
+        "mean": 35.02644567894,
+        "p50": 30.51373472249999,
+        "p95": 70.86247703200002,
+        "max": 103.64989725500004
+      },
+      "qwen_compute_s": {
+        "n": 100,
+        "mean": 12.010855695095142,
+        "p50": 10.466500291768385,
+        "p95": 21.713370204081635,
+        "max": 36.51743636708861
+      },
+      "crm_correct_elapsed_s": {
+        "n": 80,
+        "mean": 36.33471612915,
+        "p50": 30.92762876400002,
+        "p95": 78.07530032700004,
+        "max": 103.64989725500004
+      }
+    },
+    "positive_by_duration": {
+      "0–30": {
+        "n": 79,
+        "within_300_s": 71,
+        "stt": {
+          "n": 79,
+          "mean": 1.3465887005696175,
+          "p50": 1.289741668000005,
+          "p95": 1.8360581679999086,
+          "max": 1.9186840009999742
+        },
+        "qwen": {
+          "n": 79,
+          "mean": 10.776157973696208,
+          "p50": 10.352073003999976,
+          "p95": 16.208620299000017,
+          "max": 21.677500552000005
+        }
+      },
+      "30–60": {
+        "n": 6,
+        "within_300_s": 4,
+        "stt": {
+          "n": 6,
+          "mean": 3.2604247931665973,
+          "p50": 3.2863064179998673,
+          "p95": 3.917732793999903,
+          "max": 3.917732793999903
+        },
+        "qwen": {
+          "n": 6,
+          "mean": 12.72007746383334,
+          "p50": 12.460638797000001,
+          "p95": 15.361581465999961,
+          "max": 15.361581465999961
+        }
+      },
+      "60–300": {
+        "n": 5,
+        "within_300_s": 5,
+        "stt": {
+          "n": 5,
+          "mean": 13.263581147599984,
+          "p50": 12.81017812999994,
+          "p95": 15.35846033900009,
+          "max": 15.35846033900009
+        },
+        "qwen": {
+          "n": 5,
+          "mean": 34.56215760719995,
+          "p50": 35.2837470149999,
+          "p95": 36.46599839199996,
+          "max": 36.46599839199996
+        }
+      }
+    },
+    "sampled_peak_by_service_bytes": {
+      "mock-crm": 42331013.12,
+      "bot": 2734820425.728,
+      "llama": 6007585505.28
+    },
+    "memory_sample_count": 7182,
+    "same_sample_peak_bytes": 8742405931.008,
+    "details": [
+      {
+        "id": "002",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "003",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "001",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "004",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "005",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "006",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "007",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "008",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "009",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "010",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "011",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "012",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "013",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "014",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "015",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "016",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "017",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "018",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "019",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "020",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "021",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "022",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "023",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "024",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "025",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "026",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "027",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "028",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "029",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "030",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "031",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "032",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "033",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "034",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "035",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "036",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "037",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "038",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "039",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "040",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "041",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "042",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "043",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "044",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "045",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "046",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "047",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "048",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "049",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "050",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "051",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "052",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "053",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "054",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "055",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "056",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": false,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "057",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "058",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "059",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "not_implemented",
+        "crm_ok": false
+      },
+      {
+        "id": "060",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": false,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "061",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "062",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "063",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "064",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "065",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "066",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "067",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "068",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "069",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "070",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": false,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "071",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "072",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "073",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "074",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "075",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "076",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "077",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "078",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "079",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "080",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "081",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "082",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "083",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": false
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "084",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "085",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "086",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "087",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "088",
+        "stt_phone_ok": false,
+        "qwen_lead_ok": false,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "no_client_by_phone",
+        "crm_ok": false
+      },
+      {
+        "id": "089",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      },
+      {
+        "id": "090",
+        "stt_phone_ok": true,
+        "qwen_lead_ok": true,
+        "field_grades": {
+          "topic": true,
+          "description": true,
+          "next_step": true,
+          "deadline": true
+        },
+        "outcome": "saved",
+        "crm_ok": true
+      }
+    ],
+    "long": [],
+    "lead_flow": {
+      "correct_lead": 80,
+      "correct_phone_sent": 80,
+      "rejected_before_request": 5
+    }
+  },
+  "identical_transcripts": 100,
+  "identical_qwen_fields": 100,
+  "recovered": [
+    "001",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "011",
+    "012",
+    "013",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "035",
+    "036",
+    "037",
+    "039",
+    "040",
+    "041",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "052",
+    "053",
+    "054",
+    "057",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "080"
+  ],
+  "regressed": [],
+  "recovered_prior_adapter_rejections": 67
+}

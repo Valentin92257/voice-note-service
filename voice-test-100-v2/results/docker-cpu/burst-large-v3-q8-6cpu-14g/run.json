@@ -1,0 +1,122 @@
+{
+  "name": "burst-large-v3-q8-6cpu-14g",
+  "whisper": "large-v3",
+  "qwen": "8",
+  "stt_cpu": 3,
+  "qwen_cpu": 3,
+  "stt_mib": 8192,
+  "qwen_mib": 5888,
+  "ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "011",
+    "016",
+    "025",
+    "026",
+    "051",
+    "052"
+  ],
+  "parallel": 5,
+  "waves": true,
+  "long_probe": false,
+  "boot_s": {
+    "telegram": 3.3,
+    "mock-crm": 0.63,
+    "bot": 23.57,
+    "llama": 33.68
+  },
+  "container_states": {
+    "telegram": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 25924,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-27T23:29:21.881203839Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "mock-crm": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 25923,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-27T23:29:21.881172214Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "bot": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 25929,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-27T23:29:21.881195881Z",
+      "FinishedAt": "0001-01-01T00:00:00Z"
+    },
+    "llama": {
+      "Status": "running",
+      "Running": true,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 26597,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-27T23:29:49.754718796Z",
+      "FinishedAt": "0001-01-01T00:00:00Z",
+      "Health": {
+        "Status": "healthy",
+        "FailingStreak": 0,
+        "Log": [
+          {
+            "Start": "2026-11-28T00:16:14.311923506Z",
+            "End": "2026-11-28T00:16:14.392079048Z",
+            "ExitCode": 0,
+            "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   4970      0                              0\r100     15 100     15   0      0   4895      0                              0\r100     15 100     15   0      0   4841      0                              0\n{\"status\":\"ok\"}"
+          },
+          {
+            "Start": "2026-11-28T00:16:44.39379284Z",
+            "End": "2026-11-28T00:16:44.677657965Z",
+            "ExitCode": 0,
+            "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   1066      0                              0\r100     15 100     15   0      0   1038      0                              0\r100     15 100     15   0      0   1022      0                              0\n{\"status\":\"ok\"}"
+          },
+          {
+            "Start": "2026-11-28T00:17:14.690342256Z",
+            "End": "2026-11-28T00:17:14.816530173Z",
+            "ExitCode": 0,
+            "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   1678      0                              0\r100     15 100     15   0      0   1659      0                              0\r100     15 100     15   0      0   1645      0                              0\n{\"status\":\"ok\"}"
+          },
+          {
+            "Start": "2026-11-28T00:17:44.823584256Z",
+            "End": "2026-11-28T00:17:44.949514006Z",
+            "ExitCode": 0,
+            "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r100     15 100     15   0      0   1899      0                              0\r100     15 100     15   0      0   1875      0                              0\r100     15 100     15   0      0   1854      0                              0\n{\"status\":\"ok\"}"
+          },
+          {
+            "Start": "2026-11-28T00:18:14.949249631Z",
+            "End": "2026-11-28T00:18:15.020433381Z",
+            "ExitCode": 0,
+            "Output": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0{\"status\":\"ok\"}\r100     15 100     15   0      0   3796      0                              0\r100     15 100     15   0      0   3766      0                              0\r100     15 100     15   0      0   3750      0                              0\n"
+          }
+        ]
+      }
+    }
+  },
+  "error": null,
+  "wall_s": 995.79
+}

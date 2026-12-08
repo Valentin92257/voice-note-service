@@ -1,0 +1,5 @@
+7d411270f7f22d2d3a12af52f533111a5e03f3b9
+Docker client 28.0.1, server 28.0.1
+[voice-capacity-bot:latest] arm64 sha256:1da5c4572e8b9fb451b1e367625a2baa68b1e9c65f4f0a868b0aca221767d8d7
+[voice-capacity-mock-crm:latest] arm64 sha256:5ecf4437dde414fe3cdc582624bf785c0b67c960658f1be8cd8a7392ff911dc8
+[ghcr.io/ggml-org/llama.cpp:server] arm64 sha256:c2cf6c72d913b6c89a5f0929f2a866e6161e09e7dc187e0f3b0f21e923e26db3

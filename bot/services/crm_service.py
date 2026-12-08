@@ -28,6 +28,12 @@ _TRANSCRIBED_PHONE = re.compile(
     """,
     re.IGNORECASE | re.VERBOSE,
 )
+_SPOKEN_DIGITS = {
+    "ноль": "0", "нуль": "0", "один": "1", "два": "2", "три": "3",
+    "четыре": "4", "пять": "5", "шесть": "6", "семь": "7",
+    "восемь": "8", "девять": "9",
+}
+_SPOKEN_PHONE_PREFIX = re.compile(r"^(?:телефон клиента(?:[ \t]*:[ \t]*|[ \t]+))?(?:плюс[ \t]+|\+[ \t]*)?")
 
 
 class CRMNotConfiguredError(RuntimeError):
@@ -95,9 +101,15 @@ def _client_phone(lead: str | None) -> str:
     standard = _phone(value)
     if standard and "+" not in value[1:]:
         return standard
-    if not _TRANSCRIBED_PHONE.fullmatch(value):
-        return ""
-    digits = re.sub(r"[^0-9]", "", value)
+    if _TRANSCRIBED_PHONE.fullmatch(value):
+        digits = re.sub(r"[^0-9]", "", value)
+    else:
+        # Match the entire lead as one sequence of individually spoken digits.
+        spoken = _SPOKEN_PHONE_PREFIX.sub("", value.casefold(), count=1)
+        words = re.split(r"[ \t]*[,-][ \t]*|[ \t]+", spoken)
+        if len(words) != 11 or any(word not in _SPOKEN_DIGITS for word in words):
+            return ""
+        digits = "".join(_SPOKEN_DIGITS[word] for word in words)
     return digits if re.fullmatch(r"7[0-9]{10}", digits) else ""
 
 

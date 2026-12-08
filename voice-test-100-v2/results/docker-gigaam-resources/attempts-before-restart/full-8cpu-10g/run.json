@@ -1,0 +1,22 @@
+{
+  "name": "full-8cpu-10g",
+  "whisper": "gigaam-v4-rnnt-raw",
+  "qwen": "8",
+  "stt_cpu": 4,
+  "qwen_cpu": 4,
+  "stt_mib": 3584,
+  "qwen_mib": 6400,
+  "ids": [],
+  "parallel": 3,
+  "waves": false,
+  "long_probe": false,
+  "boot_s": {},
+  "container_states": {
+    "telegram": {},
+    "mock-crm": {},
+    "bot": {},
+    "llama": {}
+  },
+  "error": "Command '['docker', 'compose', '--env-file', '/dev/null', '-p', 'voice-v2-cpu', '-f', '/Users/valentingorcatov/PycharmProjects/voice-note-service/voice-test-100-v2/docker-bench/compose.yaml', '-f', '/Users/valentingorcatov/PycharmProjects/voice-note-service/voice-test-100-v2/docker-bench/gigaam/compose.yaml', 'down', '--timeout', '5']' returned non-zero exit status 1.",
+  "wall_s": 1.24
+}

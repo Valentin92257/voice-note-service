@@ -1,0 +1,8 @@
+7d411270f7f22d2d3a12af52f533111a5e03f3b9
+GigaAM commit e9bbf2e773eedd217c6f0d3b89b9728c41332b7d
+voice-capacity-gigaam-v4:e9bbf2e sha256:37c87038ce5e1e34a4d4ad4d097593e955db2dd2f16a560ee42b79e5d3123ea2
+ghcr.io/ggml-org/llama.cpp:server sha256:c2cf6c72d913b6c89a5f0929f2a866e6161e09e7dc187e0f3b0f21e923e26db3
+voice-capacity-bot:latest sha256:1da5c4572e8b9fb451b1e367625a2baa68b1e9c65f4f0a868b0aca221767d8d7
+voice-capacity-mock-crm:latest sha256:5ecf4437dde414fe3cdc582624bf785c0b67c960658f1be8cd8a7392ff911dc8
+9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031  /Users/valentingorcatov/PycharmProjects/voice-note-service/.venv/voice-docker-bench/models/qwen/Qwen3-0.6B-Q8_0.gguf
+7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /Users/valentingorcatov/PycharmProjects/voice-note-service/.venv/voice-docker-bench/models/qwen/Qwen3-4B-Q4_K_M.gguf

@@ -1,0 +1,93 @@
+services:
+  telegram:
+    image: voice-capacity-bot:latest
+    entrypoint: [python, /bench/telegram_stub.py]
+    environment:
+      PYTHONDONTWRITEBYTECODE: '1'
+    volumes:
+      - ${BENCH_DIR}:/bench:ro
+      - ${DATA_DIR}:/dataset:ro
+      - ${EXTRA_DIR:-${DATA_DIR}}:/extra:ro
+      - ${RUN_DIR}:/output
+    user: "0:0"
+    cpus: 0.5
+    mem_limit: 128m
+    networks: [lab]
+
+  mock-crm:
+    image: voice-capacity-mock-crm:latest
+    entrypoint: [python, /bench/crm_entry.py]
+    volumes:
+      - ${BENCH_DIR}:/bench:ro
+      - ${DATA_DIR}/fixtures.json:/dataset/fixtures.json:ro
+      - ${REPO_DIR}/mock_crm:/app/mock_crm:ro
+    environment:
+      PYTHONPATH: /app
+      PYTHONDONTWRITEBYTECODE: '1'
+    cpus: 0.5
+    mem_limit: 128m
+    networks: [lab]
+
+  bot:
+    image: voice-capacity-bot:latest
+    entrypoint: [python, /bench/bot_entry.py]
+    environment:
+      WHISPER_MODEL: ${WHISPER_MODEL}
+      STT_THREADS: ${STT_THREADS}
+      LLAMA_URL: http://llama:8080
+      UPSTREAM_TIMEOUT: "300"
+      CRM_URL: http://mock-crm:8000/client/add-note
+      CRM_API_KEY: bench-crm-key-local-only
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONPATH: /app
+      OMP_NUM_THREADS: ${STT_THREADS}
+    volumes:
+      - ${BENCH_DIR}:/bench:ro
+      - ${DATA_DIR}:/dataset:ro
+      - ${EXTRA_DIR:-${DATA_DIR}}:/extra:ro
+      - ${REPO_DIR}/bot:/app/bot:ro
+      - ${REPO_DIR}/extractor:/app/extractor:ro
+      - ${MODELS_DIR}/whisper:/weights:ro
+    cpus: ${STT_THREADS}
+    mem_limit: ${STT_MEMORY}
+    memswap_limit: ${STT_MEMORY}
+    networks: [lab]
+
+  llama:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command:
+      - --model
+      - /models/${QWEN_FILE}
+      - --host
+      - 0.0.0.0
+      - --port
+      - '8080'
+      - --threads
+      - ${QWEN_THREADS}
+      - --threads-batch
+      - ${QWEN_THREADS}
+      - --ctx-size
+      - '4096'
+      - --parallel
+      - '1'
+      - --batch-size
+      - '128'
+      - --ubatch-size
+      - '64'
+      - --jinja
+      - --gpu-layers
+      - '0'
+      - --device
+      - none
+      - --no-kv-offload
+      - --no-op-offload
+    volumes:
+      - ${MODELS_DIR}/qwen:/models:ro
+    cpus: ${QWEN_THREADS}
+    mem_limit: ${QWEN_MEMORY}
+    memswap_limit: ${QWEN_MEMORY}
+    networks: [lab]
+
+networks:
+  lab:
+    internal: true

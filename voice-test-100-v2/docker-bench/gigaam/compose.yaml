@@ -1,0 +1,9 @@
+services:
+  bot:
+    image: ${GIGAAM_IMAGE}
+    entrypoint: [python, /bench/gigaam/recognizer_entry.py]
+    environment:
+      PYTHONPATH: /app:/bench
+      GIGAAM_HEAD: ${GIGAAM_HEAD:-e2e}
+    volumes:
+      - ${GIGAAM_ONNX_DIR}:/gigaam-onnx:ro
